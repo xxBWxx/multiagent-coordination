@@ -1,0 +1,5 @@
+ipykernel
+jupyter
+matplotlib
+pandas
+# pydcop (used pip install git+https://github.com/Orange-OpenSource/pyDcop.git)
